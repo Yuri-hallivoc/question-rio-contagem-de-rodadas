@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo bicolorido parte 2</title>
+    <style>
+        p{
+            font-size: 22px;
+        }
+        h3{
+            font-size: 22px;
+        }
+        h2{
+            font-size: 28px;
+        }
+        h1{
+            font-size: 32px;
+        }
+        .button{
+            background-color: rgb(101, 87, 210);
+            font-size: larger;
+            color:white;
+        }
+        .answers{
+            width: 25px;
+            height: 25px;
+            margin-bottom: 5px;
+        }
+        .item{
+            margin-bottom: 5%;
+        }
+        img.preview { max-width: 100%; height: auto; border: 1px solid #ddd; padding: 6px; border-radius: 6px; }
+    </style>
+</head>
+
+<body>
+    <h1>Jogo bicolorido - Parte 2</h1>
+    <section width="100%">
+        <h2>Contando o número de rodadas</h2>
+        <iframe scrolling="no" title="Contando o número de rodadas " src="https://www.geogebra.org/material/iframe/id/xusdmzbm/width/1426/height/772/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="100%" height="400px" style="border:0px;" allowfullscreen> </iframe>
+        <h3>O que é uma jogada</h3>
+        <div class="item">
+            <p>Toda vez que um jogador seleciona um segmento, dizemos que o jogador fez uma jogada. 
+             A figura abaixo apresenta um exemplo de um tabuleiro após 3 jogadas.</p>
+            <img src="jogo após 3 jogadas.png" alt="jogo após e jodadas">
+        </div>
+        <h3>O que é uma rodada?</h3>
+        <div class="item">
+            <p>Quando os dois jogadores fazem uma jogada, chamamos de rodada. Por exemplo, após os dois jogadores terem feitos suas terceiras jogadas se encerra a terceira rodada como ilustra a figura abaixo. </p>
+            <img src="jogo após 3 rodadas.png" alt="jogo após 3 rodadas">
+            <iframe scrolling="no" title="Contagem de jogadas jogo bicolorido (2)" src="https://www.geogebra.org/material/iframe/id/kh6nhf7w/width/1366/height/708/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false" width="1366px" height="708px" style="border:0px;" allowfullscreen> </iframe>
+            <p>Quantas formas você pode fazer a primeira jogada?</p>
+            <div>A.<input class="answers" type="checkbox">10</div>
+            <div>B.<input class="answers" type="checkbox">12</div>
+            <div>C.<input class="answers" type="checkbox">16</div>
+            <div>D.<input class="answers" type="checkbox">6</div>
+            <div>E.<input class="answers" type="checkbox">4</div>
+            <input class="button" type="button" value="Verifique a minha resposta">
+        </div>
+        <div class="item">
+            <div style="background-color: grey; font-size: larger">Inserir applet de contagem 5 pontos.</div>
+            <p>Quantas formas de fazer a primeira jogada há a mais no tabuleiro de 5 vértices do que no
+                 tabuleiro de 4 vértices?
+            </p>
+            <div style="display: grid">
+                <input type="text" style="font-size: larger; margin-bottom: 1%;">
+                <input id="input_file_1" type="file">
+            </div>
+            <img id="preview" class="preview" alt="Preview aparecerá aqui">
+        </div>
+        <h3>O que acontece ao adicionar o ponto E</h3>
+        <div class="item">
+            <p>Quando passamos para o tabuleiro de 5 vértices o ponto E é adicionado. 
+            Ao adicionar o ponto E, novos segmentos são criados. Observe na figura
+            abaixo quantos segmentos são adicionados. </p>
+            <img src="jogo após adicionar 1 ponto.png" alt="jogo após adicionar 1 ponto.png">
+            <p>Quando passamos do tabuleiro de 5 para o de 6 vértices o ponto F é adicionado.
+                Observe a imagem abaixo, além do ponto F quanto segmentos são adicionados?</p>
+            <img src="jogo após adicionar 2 pontos.png" alt="jogo após adicionar 2 pontos">
+            <div>A.<input class="answers" type="checkbox">6</div>
+            <div>B.<input class="answers" type="checkbox">4</div>
+            <div>C.<input class="answers" type="checkbox">3</div>
+            <div>D.<input class="answers" type="checkbox">5</div>
+            <div>E.<input class="answers" type="checkbox">7</div>
+            <input class="button" type="button" value="Verifique a minha resposta">
+        <div class="item">
+            <p>Usando a pergunta anterior, de quantas formas você pode fazer a primeira jogada no tabuleiro de 6 vértices?</p>
+            <div>A.<input class="answers" type="checkbox">20</div>
+            <div>B.<input class="answers" type="checkbox">15</div>
+            <div>C.<input class="answers" type="checkbox">30</div>
+            <div>D.<input class="answers" type="checkbox">11</div>
+            <div>E.<input class="answers" type="checkbox">Nenhuma das respostas acima</div>
+            <input class="button" type="button" value="Verifique a minha resposta">
+        </div>
+        <div class="item">
+            <p>De quantas formas você pode fazer a primeira jogada em um tabuleiro de 7 vértices? E de 8 vértices? E de n vértices?</p>
+            <div style="display: grid">
+                <input type="text" style="font-size: larger; margin-bottom: 1%;">
+                <input id="input_file_2" type="file">
+            </div>
+            <img id="preview_2" class="preview" alt="Preview_2 aparecerá aqui">
+        </div>
+        <div class="item">
+            <p>Qual padrão há no número de formas que você pode fazer a primeira jogada entre diferentes tabuleiros?</p>
+            <div style="display: grid;">
+                <input type="text" style="font-size: larger; margin-bottom: 1%;">
+                <input id="input_file_3" type="file">
+            </div>
+            <img id="preview_3" alt="preview_3ararecerá aqui">
+        </div>
+    </section>
+</body>
+    <script>
+        input = document.getElementById('input_file_1');
+        img = document.getElementById('preview');
+        input.addEventListener('change', function() {
+    const arquivo = input.files[0]; // pega o primeiro arquivo selecionado
+    if (arquivo) {
+        // cria um link temporário para o arquivo
+        const urlTemporaria = URL.createObjectURL(arquivo);
+        img.src = urlTemporaria;
+    }
+    });
+
+     input2 = document.getElementById('input_file_2');
+        img2 = document.getElementById('preview_2');
+        input2.addEventListener('change', function() {
+    const arquivo2 = input2.files[0]; // pega o primeiro arquivo selecionado
+    if (arquivo2) {
+        // cria um link temporário para o arquivo
+        const urlTemporaria2 = URL.createObjectURL(arquivo2);
+        img2.src = urlTemporaria2;
+    }
+    });
+
+     input3 = document.getElementById('input_file_3');
+        img3 = document.getElementById('preview_3');
+        input3.addEventListener('change', function() {
+    const arquivo3 = input3.files[0]; // pega o primeiro arquivo selecionado
+    if (arquivo3) {
+        // cria um link temporário para o arquivo
+        const urlTemporaria3 = URL.createObjectURL(arquivo3);
+        img3.src = urlTemporaria3;
+    }
+    });
+</script>
+
+</html>
